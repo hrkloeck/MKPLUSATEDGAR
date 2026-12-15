@@ -110,8 +110,14 @@ From: ubuntu:25.10
 	eog \
 	saods9 \
 	feh \
-	firefox
+	snapd 
 
+
+    # ########## GENERAL SOFTWARE
+    #
+    #
+    #
+    snap install firefox
 
     # ########## GENERAL SOFTWARE FROM SOURCECODE
     #
