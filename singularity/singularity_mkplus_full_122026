@@ -109,15 +109,7 @@ From: ubuntu:25.10
 	pip \
 	eog \
 	saods9 \
-	feh \
-	snapd 
-
-
-    # ########## GENERAL SOFTWARE
-    #
-    #
-    #
-    snap install firefox
+	feh 
 
     # ########## GENERAL SOFTWARE FROM SOURCECODE
     #
@@ -268,6 +260,11 @@ From: ubuntu:25.10
     # General tools to extract the package version
     #
     pip${pyv_nonsystem} install pipgrip pipdeptree 
+
+    # General jupyter notebook
+    #
+    pip${pyv_nonsystem} install notebook 
+
 
     # Packages needed for CASACORE and WSCLEAN
     #
