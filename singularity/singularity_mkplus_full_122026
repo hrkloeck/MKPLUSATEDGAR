@@ -20,6 +20,8 @@ From: ubuntu:25.10
     export BOOST_ROOT=/usr/local/include
     export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH
     export LIBGL_ALWAYS_INDIRECT=1
+    export APPIMAGE_EXTRACT_AND_RUN=1
+    export QT_QPA_PLATFORM=xcb
 
 %files
     tricolour.yaml /opt/meersoft/yaml/
@@ -109,7 +111,8 @@ From: ubuntu:25.10
 	pip \
 	eog \
 	saods9 \
-	feh 
+	feh \
+	libfuse2t64
 
     # ########## GENERAL SOFTWARE FROM SOURCECODE
     #
